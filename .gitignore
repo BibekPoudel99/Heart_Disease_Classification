@@ -1,0 +1,5 @@
+myenv/
+__pycache__/
+.ipynb_checkpoints
+ML_MODEL/*.pkl
+Data_sets/*.csv
